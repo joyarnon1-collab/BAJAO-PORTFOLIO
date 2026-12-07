@@ -15,6 +15,18 @@ function About() {
           <li key={skill}>{skill}</li>
         ))}
       </ul>
+
+      <h2>Education</h2>
+      <div className="about-card">
+        <h3>Bachelor of Science in Information Technology</h3>
+        <p className="about-school">Cebu Technological University Danao</p>
+        <span className="about-date">2024 - Present</span>
+      </div>
+
+      <h2>Goals</h2>
+      <div className="about-card">
+        <p>To keep learning and build useful web apps.</p>
+      </div>
     </section>
   );
 }
