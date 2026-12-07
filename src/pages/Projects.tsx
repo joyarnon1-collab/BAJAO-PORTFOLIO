@@ -20,12 +20,13 @@ const projects: Project[] = [
       "A system for storing and managing student records, where users can add, view, update, and delete student information.",
     tech: ["HTML", "CSS", "JavaScript", "MySQL"],
   },
-  {
-    title: "To-Do List App",
-    description:
-      "A task manager where users can add, check off, and delete tasks to stay organized.",
-    tech: ["React", "TypeScript"],
-  },
+  
+   {
+  title: "BiyaheGo",
+  description: "An online bus booking system where passengers can reserve their trips without going to the actual bus station.",
+  tech: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+   }
+  ,
 ];
 
 function Projects() {
