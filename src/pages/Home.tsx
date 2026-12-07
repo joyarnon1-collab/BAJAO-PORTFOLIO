@@ -5,7 +5,7 @@ function Home() {
     <section className="hero">
       <p className="eyebrow">Hello, I'm</p>
       <h1>Ma. Dazzyl Joy A. Bajao</h1>
-      <h2>Bachelor of Science in Information Technology · Cebu Technological University</h2>
+      <h2>BSIT Student | Turning ideas into clean and useful web apps</h2>
       <p className="lead">
         I'm an aspiring developer who loves building clean, useful web apps.
         Take a look at what I've made and feel free to get in touch.
