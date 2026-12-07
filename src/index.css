@@ -130,3 +130,11 @@ a { color: var(--accent); }
   border-radius: 6px;
   border: 1px solid #334155;
 }
+
+/* Project card tech spacing */
+.card small {
+  display: block;
+  margin-top: 1rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
