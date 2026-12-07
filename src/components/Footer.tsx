@@ -1,7 +1,7 @@
 function Footer() {
   return (
     <footer className="footer">
-      <p>© {new Date().getFullYear()} Ma. Dazzyl Joy A. Bajao · Built with React + TypeScript</p>
+     <p>@2026 Cebu Technological University Danao | Ma. Dazzyl Joy Bajao</p>
     </footer>
   );
 }

@@ -4,7 +4,7 @@ function Navbar() {
   return (
     <nav className="navbar">
       <NavLink to="/" className="navbar-brand">
-        Ma. Dazzyl Joy A. Bajao
+        My Portfolio
       </NavLink>
 
       <ul className="navbar-links">
